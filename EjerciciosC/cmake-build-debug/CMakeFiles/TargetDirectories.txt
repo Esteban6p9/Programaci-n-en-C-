@@ -1,0 +1,3 @@
+C:/Users/stive/Downloads/EjerciciosC/cmake-build-debug/CMakeFiles/EjerciciosC.dir
+C:/Users/stive/Downloads/EjerciciosC/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/stive/Downloads/EjerciciosC/cmake-build-debug/CMakeFiles/rebuild_cache.dir
